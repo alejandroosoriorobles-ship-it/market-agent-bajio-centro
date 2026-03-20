@@ -583,6 +583,15 @@ def render_average_answer(data, metric, group_col, title_text, y1=None, y2=None)
 
 def main():
     st.title("Agente de mercado | Bajío + Centro")
+    st.markdown("""
+    Este agente responde preguntas de mercado industrial en Bajío y Centro.
+
+    **Ejemplos:**
+    - Vacancia de Naucalpan de 2020 a 2025  
+    - Inventario total de Ciudad de México  
+    - Participación por submercado  
+    - YoY de renta  
+    """)
     st.caption("Cobertura actual: Bajío y Centro. Norte aún no está habilitado.")
 
     df, market_map, submarket_map = load_data()
